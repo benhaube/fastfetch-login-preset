@@ -97,7 +97,7 @@ Now you should be able to open a new terminal window or tab and see the `fastfet
 
 I have finished writing and testing the bash script for installing and updating Fastfetch that I promised. The script checks with the GitHub API to find the version number for the latest version of Fastfetch, then compares it to the currently installed version _(if necessary)_. If no update is available, then it stops and prints a message saying Fastfetch is already up to date. If there is a new version available, the script will create a temporary directory, download the latest `fastfetch-linux-amd64.tar.gz` archive, unpack it, and finally copy the contents into the `/opt/bin` and `opt/share` directories. 
 
-> [!info]
+> [!note]
 > I have updated the `fastfetch-install.sh` script with option flags to change the install directory _(still defaults to `/opt`)_, print the script's version, and print the usage message. Also, the script now automatically detects the system's CPU architecture and picks the appropriate tarball to download. Currently, it only works for `amd64` and `aarch64`. 
 
 1. Log into your ZimaOS server via SSH as the `admin` user, enter the `/tmp` directory, and download the `fastfetch-install.sh` shell script.
