@@ -11,6 +11,7 @@ Usage: ${0##*/} [OPTIONS]
 
 Options:
   -d, --dir <path>  Specify installation directory (default: /opt)
+  -v, --version     Show the script version and exit
   -h, --help        Show this help message and exit
 EOF
 }
