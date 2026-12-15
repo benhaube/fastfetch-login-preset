@@ -2,6 +2,7 @@
 set -eu
 umask 022
 
+VERSION="v1.0.0"
 INSTALL_DIR="/opt"
 
 usage() {
@@ -36,6 +37,10 @@ while [ $# -gt 0 ]; do
       ;;
     -h|--help)
       usage
+      exit 0
+      ;;
+    -v|--version)
+      echo "Fastfetch Install Script: $VERSION"
       exit 0
       ;;
     *)
