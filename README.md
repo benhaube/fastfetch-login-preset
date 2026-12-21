@@ -2,16 +2,16 @@
     <img src=".assets/icons/square-terminal.png" alt="Project logo">
 </p>
 
-<p>
-    <h1 align="center">
-        Fastfetch Login Preset
-    </h1>
-</p>
-
 <p align="center">
     <a href="#install">Install Presets</a>
     ·
     <a href="#zimaos">ZimaOS Setup</a>
+</p>
+
+<p>
+    <h1 align="center">
+        Fastfetch Login Preset
+    </h1>
 </p>
 
 ### About
@@ -30,10 +30,21 @@ This is a preset for Fastfetch that is intended to run on login when you open a 
 ### Screenshots
 
 <p align=center>
-    <img src=".assets/screenshots/fastfetch-login.png" alt="Screenshot of the fastfetch login preset" width="800">
-    <img src=".assets/screenshots/fastfetch-login-mobile.png" alt="Screenshot of the fastfetch login mobile preset" width="800">
-    <img src=".assets/screenshots/fastfetch-login-zimaos.png" alt="Screenshot of the fastfetch login zimaos preset" width="800">
-    <img src=".assets/screenshots/fastfetch-login-zimaos-large.png" alt="Screenshot of the fastfetch login zimaos preset with large ASCII logo" width="800">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-light.png">
+        <img alt="Screenshot of Fastfetch login preset" src=".assets/screenshots/fastfetch-login-light.png" width="100%">
+    </picture>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-mobile-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-mobile-light.png">
+        <img alt="Screenshot of Fastfetch login mobile preset" src=".assets/screenshots/fastfetch-login-mobile-light.png" width="100%">
+    </picture>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-zimaos-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-zimaos-light.png">
+        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-light.png" width="100%">
+    </picture>
 </p>
 
 ### Install
