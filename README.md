@@ -3,6 +3,16 @@
 </p>
 
 <p align="center">
+    <a href="https://github.com/benhaube/fastfetch-login-preset/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/benhaube/fastfetch-login-preset?label=License"></a>
+    &nbsp;
+    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/benhaube/fastfetch-login-preset?style=flat&label=Repo%20Stars"></a>
+    &nbsp;
+    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/benhaube/fastfetch-login-preset/total?label=Downloads"></a>
+    &nbsp;
+    <a href="https://github.com/benhaube/fastfetch-login-preset/releases/latest"><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?label=Release"></a>
+</p>
+
+<p align="center">
     <a href="#install">Install Presets</a>
     ·
     <a href="#zimaos">ZimaOS Setup</a>
@@ -16,20 +26,11 @@
     </h1>
 </p>
 
-### About
+This is a preset for Fastfetch that is intended to run on login when you open a terminal, or login to your server over SSH. It shows relevant system information and an ASCII logo of your operating system. You can change the colors of the presets to match your distribution. Currently, they are cyan to match fedora. 
 
-This is a preset for Fastfetch that is intended to run on login when you open a terminal, or login to your server over SSH. It shows relevant system information and an ASCII logo of your operating system. 
+This preset requires a [Nerd Font](https://www.nerdfonts.com/) to be installed and set in your terminal to properly display the icons. If you are using a mobile device (such as a laptop) you can use the `login-mobile.jsonc` preset instead to show power adaptor and battery information. If your computer does not have an active Wi-Fi connection you can use the `login-no-wifi.jsonc` preset.
 
-> [!note]
-> *You can change the colors of the presets to match your distribution. Currently, they are cyan to match fedora.*
-> 
-> *This preset requires a [Nerd Font](https://www.nerdfonts.com/) to be installed and set in your terminal to properly display the icons.*
-> 
-> *If you are using a mobile device (such as a laptop) you can use the `login-mobile.jsonc` preset instead to show power adaptor and battery information.*
-> 
-> *If your computer does not have an active Wi-Fi connection you can use the `login-no-wifi.jsonc` preset.*
-
-### Install
+## Install
 
 1. Clone the Github repository:
 
@@ -84,9 +85,9 @@ This is a preset for Fastfetch that is intended to run on login when you open a 
 
 Now you should be able to open a new terminal window or tab and see the `fastfetch` command run with the `login.jsonc` profile before you get your terminal prompt. 
 
-### ZimaOS
+## ZimaOS
 
-#### Install Fastfetch with Script
+### Install Fastfetch with Script
 
 I have finished writing and testing the bash script for installing and updating Fastfetch that I promised. The script checks with the GitHub API to find the version number for the latest version of Fastfetch, then compares it to the currently installed version _(if necessary)_. If no update is available, then it stops and prints a message saying Fastfetch is already up to date. If there is a new version available, the script will create a temporary directory, download the latest `fastfetch-linux-amd64.tar.gz` archive, unpack it, and finally copy the contents into the `/opt/bin` and `opt/share` directories. 
 
@@ -109,7 +110,7 @@ I have finished writing and testing the bash script for installing and updating 
 > [!tip]
 > As a bonus, you can move the script into a more permanent location and use the [Cron module](https://github.com/chicohaager/cron) developed by [@chicohaager](https://github.com/chicohaager) to automate the script. This will keep the Fastfetch binary on your server updated with the latest version. If you are not sure where to keep your scripts, I prefer to keep mine in their own directory, `/opt/scripts`.
 
-#### Install Fastfetch Manually
+### Install Fastfetch Manually
 
 1. On another PC, download the latest release from the Fastfetch [GitHub repo](https://github.com/fastfetch-cli/fastfetch) for your ZimaOS system's architecture:
 
@@ -180,7 +181,7 @@ I have finished writing and testing the bash script for installing and updating 
 
 8. Run the `fastfetch` command to make sure it is working.
 
-#### Add Login Preset
+### Add Login Preset
 
 1. Still in the `/tmp` directory, clone my [GitHub repo](https://github.com/benhaube/fastfetch-login-preset):
 
@@ -221,7 +222,7 @@ Congratulations! Now you will see a custom Fastfetch preset showing relevant sys
 > [!tip]
 > To use the version with the large ASCII logo, replace the file names in the copy commands with `login-zima-large.jsonc` and `zimaos-large.txt`. You can also copy both versions if you want to have an option.
 
-### Screenshots
+## Screenshots
 
 <p align=center>
     <picture>
