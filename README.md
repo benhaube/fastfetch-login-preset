@@ -27,26 +27,6 @@ This is a preset for Fastfetch that is intended to run on login when you open a 
 > 
 > *If your computer does not have an active Wi-Fi connection you can use the `login-no-wifi.jsonc` preset.*
 
-### Screenshots
-
-<p align=center>
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-light.png">
-        <img alt="Screenshot of Fastfetch login preset" src=".assets/screenshots/fastfetch-login-light.png" width="100%">
-    </picture>
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-mobile-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-mobile-light.png">
-        <img alt="Screenshot of Fastfetch login mobile preset" src=".assets/screenshots/fastfetch-login-mobile-light.png" width="100%">
-    </picture>
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-zimaos-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-zimaos-light.png">
-        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-light.png" width="100%">
-    </picture>
-</p>
-
 ### Install
 
 1. Clone the Github repository:
@@ -238,3 +218,23 @@ Congratulations! Now you will see a custom Fastfetch preset showing relevant sys
 
 > [!tip]
 > To use the version with the large ASCII logo, replace the file names in the copy commands with `login-zima-large.jsonc` and `zimaos-large.txt`. You can also copy both versions if you want to have an option.
+
+### Screenshots
+
+<p align=center>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-light.png">
+        <img alt="Screenshot of Fastfetch login preset" src=".assets/screenshots/fastfetch-login-light.png" width="80%">
+    </picture>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-mobile-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-mobile-light.png">
+        <img alt="Screenshot of Fastfetch login mobile preset" src=".assets/screenshots/fastfetch-login-mobile-light.png" width="80%">
+    </picture>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-zimaos-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-zimaos-light.png">
+        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-light.png" width="80%">
+    </picture>
+</p>
