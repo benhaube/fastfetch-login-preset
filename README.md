@@ -6,6 +6,8 @@
     <a href="#install">Install Presets</a>
     ·
     <a href="#zimaos">ZimaOS Setup</a>
+    ·
+    <a href="#screenshots">Screenshots</a>
 </p>
 
 <p>
