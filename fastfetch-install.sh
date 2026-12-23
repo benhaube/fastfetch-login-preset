@@ -2,7 +2,7 @@
 set -eu
 umask 022
 
-VERSION="v1.0.0"
+VERSION="v1.0.1"
 INSTALL_DIR="/opt"
 
 usage() {
