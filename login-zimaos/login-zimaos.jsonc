@@ -6,7 +6,8 @@
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
     "type": "file",
-    "source": "/opt/share/fastfetch/logos/zimaos.txt", // Change to '/usr' if fastfetch is not installed in '/opt/bin'
+    // Change to '/usr/share/fastfetch/logos' if fastfetch is installed in '/usr/bin'
+    "source": "/opt/share/fastfetch/logos/zimaos.txt",
     "color": {
       "1": "#fa0",
       "2": "white"
@@ -78,7 +79,7 @@
       "type": "localip",
       "key": "Primary IP",
       "namePrefix": "eth0", // Duplicate this block and change the interface for every NIC
-      "defaultRouteOnly": false,
+      "defaultRouteOnly": false, // Show only IPs on interfaces that carry the system's default route for an enabled address family
       "showMac": true,
       "showSpeed": true,
       "format": "{4} ({7}) - IPv4[{1}] MAC[{3}]"
@@ -94,11 +95,13 @@
     },
     {
       "type": "publicip",
+      // Uncomment if you have an IPv6 public IP address
       // "ipv6": true,
       "timeout": 1000
     },
     {
       "type": "dns",
+      // Show both IPv4 and IPv6 DNS servers
       "showType": "both"
     },
     "netio"

@@ -75,6 +75,8 @@
     },
     {
       "type": "disk",
+      // Uncomment to select mount points you want to show *(defaults to every mount point)*
+      // "folders": "/mnt/nvme0n1p1:/mnt/Quick-Storage",
       "format": "{13}{3}: {1} / {2} - {10} - {9}"
     },
     "break",
@@ -89,6 +91,8 @@
     {
       "type": "localip",
       "key": "Local IP",
+      // Uncomment to show only IPs on interfaces that carry the system's default route for an enabled address family
+      // "defaultRouteOnly": true,
       "showIpv6": true,
       "showMac": true,
       "showSpeed": true,
@@ -96,10 +100,13 @@
     },
     {
       "type": "publicip",
+      // Uncomment if you have an IPv6 public IP address
+      // "ipv6": true,
       "timeout": 1000
     },
     {
       "type": "dns",
+      // Show both IPv4 and IPv6 DNS servers
       "showType": "both"
     },
     "netio"
