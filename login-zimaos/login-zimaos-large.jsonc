@@ -69,15 +69,15 @@
     },
     {
       "type": "disk",
+      // Uncomment to select mount points you want to show *(defaults to every mount point)*
+      // "folders": "/media/nvme0n1p1:/media/Quick-Storage",
       "format": "{13}{3}: {1} / {2} - {20} - {9}"
-      // Uncomment to select mount points
-      // "folders": "/media/nvme0n1p1:/media/Quick-Storage"
     },
     "break",
     {
       "type": "localip",
       "key": "Primary IP",
-      "namePrefix": "eth0",
+      "namePrefix": "eth0", // Duplicate this block and change the interface for every NIC
       "defaultRouteOnly": false,
       "showMac": true,
       "showSpeed": true,
@@ -94,7 +94,7 @@
     },
     {
       "type": "publicip",
-      // "showAllIps": true,
+      // "ipv6": true,
       "timeout": 1000
     },
     {
