@@ -15,10 +15,15 @@
   },
   "display": {
     "bar": {
-      "width": 10 // Width of percentage bars
+      // Uncomment this section to change the characters that make up the percentage bar
+      /* "char": {
+        "elapsed": "■",
+        "total": "-"
+      }, */
+      "width": 10 // Define the width in characters of the percentage bars (e.g., 10 = ten characters wide)
     },
     "percent": {
-      "type": 3, // 1=number, 2=bar, 3=both, 9=colored number
+      "type": 3, // Defines how percentages are shown (Options: 0=use_global_setting, 1=number, 2=bar, 3=both, 9=colored number)
       "color": {
         "green": "light_green",
         "yellow": "light_yellow",
@@ -26,10 +31,10 @@
       }
     },
     "key": {
-      "type": "icon", // string, icon, both, or none
-      "width": 5 // Aligns keys to this width
+      "type": "icon", // Defines the key type (Options: string, icon, both, or none) 
+      "width": 5 // Aligns every key to a uniform width
     },
-    "separator": " ↪", // Separator between keys and values
+    "separator": " ↪", // Defines the separator character shown between keys and values
     "color": {
       "separator": "#fa0",
       "title": "white",
@@ -75,13 +80,20 @@
       "format": "{13}{3}: {1} / {2} - {20} - {9}"
     },
     "break",
+    /* 
+       Duplicate the 'localip' block and change the interface ('namePrefix') for every NIC you want to show 
+       Use the command 'nmcli device' to show the list of network interface device names (in the "DEVICE" column)
+    */
     {
       "type": "localip",
       "key": "Primary IP",
-      "namePrefix": "eth0", // Duplicate this block and change the interface for every NIC
+      "namePrefix": "eth0",
       "defaultRouteOnly": false, // Show only IPs on interfaces that carry the system's default route for an enabled address family
       "showMac": true,
       "showSpeed": true,
+      // To show IPv6 addresses, uncomment the two lines below and remove or comment out the existing "format" line
+      // "showAllIps": true,
+      // "format": "{4} ({7}) - IPv4[{1}] IPv6[{2}] MAC[{3}]"
       "format": "{4} ({7}) - IPv4[{1}] MAC[{3}]"
     },
     {
@@ -91,6 +103,9 @@
       "defaultRouteOnly": false,
       "showMac": true,
       "showSpeed": true,
+      // To show IPv6 addresses, uncomment the two lines below and remove or comment out the existing "format" line
+      // "showAllIps": true,
+      // "format": "{4} ({7}) - IPv4[{1}] IPv6[{2}] MAC[{3}]"
       "format": "{4} ({7}) - IPv4[{1}] MAC[{3}]"
     },
     {
@@ -101,7 +116,7 @@
     },
     {
       "type": "dns",
-      // Show both IPv4 and IPv6 DNS servers
+      // Show both IPv4 and IPv6 DNS servers (Options: both, ipv4, ipv6)
       "showType": "both"
     },
     "netio"
