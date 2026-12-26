@@ -1,5 +1,9 @@
 <p align="center">
-    <img src=".assets/icons/square-terminal.png" alt="Project logo" width="300" height="300">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/icons/square-terminal-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/icons/square-terminal-light.png">
+        <img alt="Project logo" src=".assets/icons/square-terminal-light.png">
+    </picture>
 </p>
 
 <p align="center">
