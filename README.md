@@ -148,6 +148,8 @@ Options:
     sudo cp login-zimaos-large.jsonc /opt/share/fastfetch/presets/login-large.jsonc
     ```
 
+    ***Note:*** *The commands rename the preset files to `login.jsonc` and `login-large.jsonc` for simplicity.*
+
 4. Make the logos directory and move the .txt files into it:
 
     ``` bash
