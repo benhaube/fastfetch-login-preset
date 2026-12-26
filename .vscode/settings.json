@@ -1,5 +1,10 @@
 {
     "json.schemaDownload.trustedDomains": {
         "https://github.com": true
-    }
+    },
+    "cSpell.words": [
+        "chicohaager",
+        "fastfetch",
+        "zimaos"
+    ]
 }
