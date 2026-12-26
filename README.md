@@ -1,33 +1,33 @@
 <p align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".assets/icons/square-terminal-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset=".assets/icons/square-terminal-light.png">
-        <img alt="Project logo" src=".assets/icons/square-terminal-light.png" width="250" height="250">
-    </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".assets/icons/square-terminal-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset=".assets/icons/square-terminal-light.png">
+    <img alt="Project logo" src=".assets/icons/square-terminal-light.png" width="250" height="250">
+  </picture>
 </p>
 
 <p align="center">
-    <a href="https://github.com/benhaube/fastfetch-login-preset/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/benhaube/fastfetch-login-preset?label=License" style="vertical-align: middle"></a>
-    &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/benhaube/fastfetch-login-preset?style=flat&label=Repo%20Stars" style="vertical-align: middle"></a>
-    &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/benhaube/fastfetch-login-preset/total?label=Downloads" style="vertical-align: middle"></a>
-    &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset/releases/latest"><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?label=Release" style="vertical-align: middle"></a>
+  <a href="https://github.com/benhaube/fastfetch-login-preset/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/benhaube/fastfetch-login-preset?label=License" style="vertical-align: middle"></a>
+  &nbsp;
+  <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/benhaube/fastfetch-login-preset?style=flat&label=Repo%20Stars" style="vertical-align: middle"></a>
+  &nbsp;
+  <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/benhaube/fastfetch-login-preset/total?label=Downloads" style="vertical-align: middle"></a>
+  &nbsp;
+  <a href="https://github.com/benhaube/fastfetch-login-preset/releases/latest"><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?label=Release" style="vertical-align: middle"></a>
 </p>
 
 <p align="center">
-    <a href="#install">Install Presets</a>
-    ·
-    <a href="#zimaos">ZimaOS Setup</a>
-    ·
-    <a href="#screenshots">Screenshots</a>
+  <a href="#install">Install Presets</a>
+  ·
+  <a href="#zimaos">ZimaOS Setup</a>
+  ·
+  <a href="#screenshots">Screenshots</a>
 </p>
 
 <p>
-    <h1 align="center">
-        Fastfetch Login Preset
-    </h1>
+  <h1 align="center">
+    Fastfetch Login Preset
+  </h1>
 </p>
 
 This is a preset for Fastfetch that is intended to run on login when you open a terminal, or login to your server over SSH. It shows relevant system information and an ASCII logo of your operating system. You can change the colors of the presets to match your distribution. Currently, they are cyan to match fedora. 
@@ -167,20 +167,41 @@ Congratulations! Now you will see a custom Fastfetch preset showing relevant sys
 
 ## Screenshots
 
-<p align=center>
-    <picture>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-dark.png">
         <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-light.png">
-        <img alt="Screenshot of Fastfetch login preset" src=".assets/screenshots/fastfetch-login-light.png" width="80%">
-    </picture>
-    <picture>
+        <img alt="Screenshot of Fastfetch login preset" src=".assets/screenshots/fastfetch-login-light.png" width="100%">
+      </picture><br />
+      <sub>Preset: <code>login.jsonc</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-mobile-dark.png">
         <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-mobile-light.png">
-        <img alt="Screenshot of Fastfetch login mobile preset" src=".assets/screenshots/fastfetch-login-mobile-light.png" width="80%">
-    </picture>
-    <picture>
+        <img alt="Screenshot of Fastfetch login mobile preset" src=".assets/screenshots/fastfetch-login-mobile-light.png" width="100%">
+      </picture><br />
+      <sub>Preset: <code>login-mobile.jsonc</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-zimaos-dark.png">
         <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-zimaos-light.png">
-        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-light.png" width="80%">
-    </picture>
-</p>
+        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-light.png" width="100%">
+      </picture><br />
+      <sub>Preset: <code>login-zimaos.jsonc</code><sub>
+    </td>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".assets/screenshots/fastfetch-login-zimaos-large-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset=".assets/screenshots/fastfetch-login-zimaos-large-light.png">
+        <img alt="Screenshot of Fastfetch login ZimaOS preset" src=".assets/screenshots/fastfetch-login-zimaos-large-light.png" width="100%">
+      </picture><br />
+      <sub>Preset: <code>login-zimaos-large.jsonc</code><sub>
+    </td>
+  </tr>
+</table>
