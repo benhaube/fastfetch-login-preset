@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-    <a href="https://github.com/benhaube/fastfetch-login-preset/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/benhaube/fastfetch-login-preset?label=License"></a>
+    <a href="https://github.com/benhaube/fastfetch-login-preset/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/benhaube/fastfetch-login-preset?label=License" style="vertical-align: middle"></a>
     &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/benhaube/fastfetch-login-preset?style=flat&label=Repo%20Stars"></a>
+    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/benhaube/fastfetch-login-preset?style=flat&label=Repo%20Stars" style="vertical-align: middle"></a>
     &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/benhaube/fastfetch-login-preset/total?label=Downloads"></a>
+    <a href="https://github.com/benhaube/fastfetch-login-preset"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/benhaube/fastfetch-login-preset/total?label=Downloads" style="vertical-align: middle"></a>
     &nbsp;
-    <a href="https://github.com/benhaube/fastfetch-login-preset/releases/latest"><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?label=Release"></a>
+    <a href="https://github.com/benhaube/fastfetch-login-preset/releases/latest"><img alt="GitHub Tag" src="https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?label=Release" style="vertical-align: middle"></a>
 </p>
 
 <p align="center">
