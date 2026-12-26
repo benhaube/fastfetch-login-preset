@@ -2,7 +2,7 @@
     <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".assets/icons/square-terminal-dark.png">
         <source media="(prefers-color-scheme: light)" srcset=".assets/icons/square-terminal-light.png">
-        <img alt="Project logo" src=".assets/icons/square-terminal-light.png">
+        <img alt="Project logo" src=".assets/icons/square-terminal-light.png" width="250" height="250">
     </picture>
 </p>
 
