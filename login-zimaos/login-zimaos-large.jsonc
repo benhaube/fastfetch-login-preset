@@ -16,10 +16,12 @@
   "display": {
     "bar": {
       // Uncomment this section to change the characters that make up the percentage bar
-      /* "char": {
+      /*
+      "char": {
         "elapsed": "■",
         "total": "-"
-      }, */
+      }, 
+      */
       "width": 10 // Define the width in characters of the percentage bars (e.g., 10 = ten characters wide)
     },
     "percent": {
