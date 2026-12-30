@@ -55,6 +55,20 @@
     },
     "loadavg",
     "processes",
+    {
+      "type": "cpu",
+      "temp": true,
+      "format": "{1}: {8}"
+    },
+    // Uncomment the GPU module block to show the GPU model and temperature *(discrete GPUs only)*
+    /* 
+    {
+      "type": "gpu",
+      "temp": true,
+      "driverSpecific": true,
+      "format": "{2}: {4}"
+    },
+    */
     "break",
     "os",
     {
