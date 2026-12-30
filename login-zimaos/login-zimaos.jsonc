@@ -52,6 +52,7 @@
     {
       "key": " ",
       "type": "custom",
+      "outputColor": "white",
       "format": "---------------------------"
     },
     "loadavg",
