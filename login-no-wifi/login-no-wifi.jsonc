@@ -62,7 +62,11 @@
       "format": "{2}"
     },
     "uptime",
-    "packages",
+    {
+      "type": "packages",
+      // Combine related package managers into single counts (e.g., flatpak-system + flatpak-user = flatpak)
+      "combined": true
+    },
     "break",
     {
       "type": "memory",
