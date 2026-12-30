@@ -35,7 +35,7 @@
       "width": 5 // Aligns every key to a uniform width
     },
     "separator": " ↪", // Defines the separator character shown between keys and values
-    // Customize the colors used for the separator character, title, output, and keys
+    // Change the colors used for the separator character, title, output, and keys
     "color": {
       "separator": "bright_cyan",
       "title": "white",
