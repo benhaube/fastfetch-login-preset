@@ -65,7 +65,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "#fa0",
-      "format": "{$1} {#1}Hardware & Processes{#1} {$1}"
+      "format": "{#1}{$1} Hardware & Processes {$1}{#1}"
     },
     "loadavg",
     "processes",
@@ -88,7 +88,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "#fa0",
-      "format": "{$1} {#1}Operating System{#1} {$1}"
+      "format": "{#1}{$1} Operating System {$1}{#1}"
     },
     "os",
     {
@@ -106,7 +106,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "#fa0",
-      "format": "{$1} {#1}Memory & Storage{#1} {$1}"
+      "format": "{#1}{$1} Memory & Storage {$1}{#1}"
     },
     {
       "type": "memory",
@@ -127,7 +127,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "#fa0",
-      "format": "{$1} {#1}Network Interface{#1} {$1}"
+      "format": "{#1}{$1} Network Interface {$1}{#1}"
     },
     /* 
        Duplicate the 'localip' block and change the interface ('namePrefix') for every NIC you want to show 

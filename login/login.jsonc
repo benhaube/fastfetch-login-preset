@@ -64,7 +64,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "bright_cyan",
-      "format": "{$1} {#1}Hardware & Processes{#1} {$1}"
+      "format": "{#1}{$1} Hardware & Processes {$1}{#1}"
     },
     "loadavg",
     "processes",
@@ -87,7 +87,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "bright_cyan",
-      "format": "{$1} {#1}Operating System{#1} {$1}"
+      "format": "{#1}{$1} Operating System {$1}{#1}"
     },
     "os",
     {
@@ -105,7 +105,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "bright_cyan",
-      "format": "{$1} {#1}Memory & Storage{#1} {$1}"
+      "format": "{#1}{$1} Memory & Storage {$1}{#1}"
     },
     {
       "type": "memory",
@@ -126,7 +126,7 @@
       "type": "custom",
       "key": " ",
       "outputColor": "bright_cyan",
-      "format": "{$1} {#1}Network Interface{#1} {$1}"
+      "format": "{#1}{$1} Network Interface {$1}{#1}"
     },
     {
       "type": "wifi",
