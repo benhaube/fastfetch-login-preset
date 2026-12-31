@@ -50,14 +50,17 @@
     ]
   },
   "modules": [
+    // Uncomment the 'title', 'datetime', and 'break' modules to re-enable
+    /* 
     "title",
     {
       "key": " ",
       "type": "datetime",
       "format": "{month-name-short} {day-pretty}, {year}: {hour-pretty}:{minute-pretty}:{second-pretty} {timezone-name}",
-      "outputColor": "#fa0"
+      "outputColor": "bright_cyan"
     },
     "break",
+    */
     {
       "type": "custom",
       "key": " ",
