@@ -44,7 +44,10 @@
       "title": "white",
       "output": "default",
       "keys": "white"
-    }
+    },
+    "constants": [
+      "─────────────────" // {$1}, used in Custom module
+    ]
   },
   "modules": [
     "title",
@@ -54,11 +57,12 @@
       "format": "{month-name-short} {day-pretty}, {year}: {hour-pretty}:{minute-pretty}:{second-pretty} {timezone-name}",
       "outputColor": "#fa0"
     },
+    "break",
     {
-      "key": " ",
       "type": "custom",
-      "outputColor": "white",
-      "format": "---------------------------"
+      "key": " ",
+      "outputColor": "#fa0",
+      "format": "{$1} {#1}Hardware & Processes{#1} {$1}"
     },
     "loadavg",
     "processes",
@@ -77,6 +81,12 @@
     },
     */
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "#fa0",
+      "format": "{$1} {#1}Operating System{#1} {$1}"
+    },
     "os",
     {
       "type": "kernel",
@@ -89,6 +99,12 @@
       "combined": true
     },
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "#fa0",
+      "format": "{$1} {#1}Memory & Storage{#1} {$1}"
+    },
     {
       "type": "memory",
       "format": "{4}{3}: {1} / {2}"
@@ -104,6 +120,12 @@
       "format": "{13}{3}: {1} / {2} - {20} - {9}"
     },
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "#fa0",
+      "format": "{$1} {#1}Network Interface{#1} {$1}"
+    },
     /* 
        Duplicate the 'localip' block and change the interface ('namePrefix') for every NIC you want to show 
        Use the command 'nmcli device' to show the list of network interface device names (in the "DEVICE" column)

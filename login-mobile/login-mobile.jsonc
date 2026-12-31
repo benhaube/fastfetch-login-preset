@@ -42,7 +42,10 @@
       "title": "white",
       "output": "default",
       "keys": "white"
-    }
+    },
+    "constants": [
+      "─────────────────" // {$1}, used in Custom module
+    ]
   },
   "modules": [
     "title",
@@ -52,11 +55,12 @@
       "format": "{month-name-short} {day-pretty}, {year}: {hour-pretty}:{minute-pretty}:{second-pretty} {timezone-name}",
       "outputColor": "bright_cyan"
     },
+    "break",
     {
-      "key": " ",
       "type": "custom",
-      "outputColor": "white",
-      "format": "---------------------------"
+      "key": " ",
+      "outputColor": "bright_cyan",
+      "format": "{$1} {#1}Hardware & Processes{#1} {$1}"
     },
     "loadavg",
     "processes",
@@ -83,6 +87,12 @@
       "format": "{10}{4}: {5} - {1} - {3} - Cycles: {7}"
     },
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "bright_cyan",
+      "format": "{$1} {#1}Operating System{#1} {$1}"
+    },
     "os",
     {
       "type": "kernel",
@@ -95,6 +105,12 @@
       "combined": true
     },
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "bright_cyan",
+      "format": "{$1} {#1}Memory & Storage{#1} {$1}"
+    },
     {
       "type": "memory",
       "format": "{4}{3}: {1} / {2}"
@@ -110,6 +126,12 @@
       "format": "{13}{3}: {1} / {2} - {10} - {9}"
     },
     "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "outputColor": "bright_cyan",
+      "format": "{$1} {#1}Network Interface{#1} {$1}"
+    },
     {
       "type": "wifi",
       "format": "{1} - {2}"
